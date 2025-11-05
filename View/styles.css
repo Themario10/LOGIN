@@ -1,0 +1,150 @@
+:root {
+  /* Colores base (modo claro) */
+  --color-bg: #f8f9fa;
+  --color-text: #1a1a1a;
+  --color-primary: #007bff;
+  --color-secondary: #6c757d;
+  --color-card: #ffffff;
+  --color-border: #ddd;
+  --color-success: #d4edda;
+  --color-input-bg: #fff;
+}
+
+/* Modo oscuro */
+body.dark-mode {
+  --color-bg: #181818;
+  --color-text: #e4e4e4;
+  --color-primary: #3391ff;
+  --color-secondary: #aaa;
+  --color-card: #222;
+  --color-border: #333;
+  --color-success: #204d34;
+  --color-input-bg: #e7e7e7ff;
+}
+
+/* ----------------------------- */
+/* ESTILOS GLOBALES */
+/* ----------------------------- */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--color-card) !important;
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.nav-link,
+.navbar-brand {
+  color: var(--color-text) !important;
+  transition: color 0.3s;
+}
+
+.nav-link:hover,
+.navbar-brand:hover {
+  color: var(--color-primary) !important;
+}
+
+/* Botón modo oscuro */
+#modoToggle {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Tarjetas de productos */
+.card {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  transition: background 0.3s, color 0.3s, transform 0.2s;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card-body {
+  color: var(--color-text);
+}
+
+/* Inputs y alertas */
+input,
+.form-control {
+  background-color: var(--color-input-bg);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  transition: background 0.3s, color 0.3s;
+}
+
+.alert-success {
+  background-color: var(--color-success) !important;
+  color: #d9ffd9 !important;
+  border: none;
+}
+
+/* Tabla del carrito */
+.table {
+  color: var(--color-text);
+  background-color: var(--color-card);
+}
+
+.table th,
+.table td {
+  border-color: var(--color-border) !important;
+}
+
+.table thead {
+  background-color: var(--color-primary);
+  color: #fff;
+}
+
+/* Botones */
+.btn-primary {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.btn-primary:hover {
+  background-color: #0069d9;
+}
+
+.btn-danger {
+  transition: background 0.3s;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+}
+
+/* Footer */
+footer {
+  background: var(--color-card);
+  color: var(--color-text);
+  border-top: 1px solid var(--color-border);
+  padding: 15px 0;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Enlaces */
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline
+}
